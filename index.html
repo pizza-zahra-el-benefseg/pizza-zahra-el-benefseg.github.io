@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=790c0e36-13e3-44d8-9356-2ca102ff2963
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=yes">
+    <title>بيتزا زهرة البنفسج</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="avatar-container">
+            <img src="https://cdn.phototourl.com/free/2026-09-03-b06316fd-c5af-4833-97dd-14b07e43164a.jpg" alt="بيتزا زهرة البنفسج" class="avatar-img">
+        </div>
+
+        <h1 class="main-title">بيتزا زهرة البنفسج</h1>
+        <p class="description">
+            مطعم بيتزا زهرة البنفسج يقدم أشهى الوجبات الشهية <br>
+            (بيتزا - فطائر - كريب - باستا - حواوشي - فطير مشلتت)
+            <span class="best-slogan">نسعي دائمآ لنكون الأفضل</span>
+        </p>
+
+        <div class="social-icons">
+            <a href="https://wa.me/201144466107" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/share/14n2JZNVPWL/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+
+        <div class="info-text">
+            <p class="slogan">بيتزا زهرة البنفسج أصل الطعم</p>
+        </div>
+
+        <div class="links-list">
+            <a href="https://wa.me/201144466107" target="_blank" rel="noopener noreferrer" class="tree-button">
+                <i class="fa-brands fa-whatsapp btn-icon-left"></i>
+                <span class="btn-text">مراسلة WhatsApp</span>
+                <i class="fa-solid fa-ellipsis-vertical btn-icon-right"></i>
+            </a>
+
+            <button class="tree-button" id="openMenu">
+                <i class="fa-solid fa-book-open btn-icon-left"></i>
+                <span class="btn-text">الـمنـيــو / Menu</span>
+                <i class="fa-solid fa-ellipsis-vertical btn-icon-right"></i>
+            </button>
+
+            <a href="https://maps.app.goo.gl/t2ZhGt3v1i8Cn82L6" target="_blank" rel="noopener noreferrer" class="tree-button">
+                <i class="fa-solid fa-location-dot btn-icon-left"></i>
+                <span class="btn-text">موقعنا على الخريطة</span>
+                <i class="fa-solid fa-ellipsis-vertical btn-icon-right"></i>
+            </a>
+
+            <a href="https://www.facebook.com/share/14n2JZNVPWL/" target="_blank" rel="noopener noreferrer" class="tree-button">
+                <i class="fa-brands fa-facebook-f btn-icon-left"></i>
+                <span class="btn-text">صفحة بيتزا زهرة البنفسج</span>
+                <i class="fa-solid fa-ellipsis-vertical btn-icon-right"></i>
+            </a>
+        </div>
+
+        <footer class="copyright-footer">
+            <p><i class="fa-regular fa-copyright"></i> جميع الحقوق محفوظة لـ <span>بيتزا زهرة البنفسج</span></p>
+        </footer>
+    </div>
+
+    <div class="modal" id="menuModal">
+        <div class="modal-box">
+            <button class="close-btn" id="closeMenu">&times;</button>
+            <div class="images-wrapper">
+                <div class="img-card">
+                    <img src="https://cdn.phototourl.com/free/2026-09-03-3a94fd36-843d-407e-8741-764bc8106557.jpg" alt="منيو بيتزا زهرة البنفسج 1" class="menu-img-sharp">
+                </div>
+                <div class="img-card">
+                    <img src="https://cdn.phototourl.com/free/2026-09-03-f536effd-804f-4a3a-8a79-053eec3df69c.jpg" alt="منيو بيتزا زهرة البنفسج 2" class="menu-img-sharp">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="single-image-view" id="singleImageView">
+        <button class="view-close-btn" id="closeSingleView">&times;</button>
+        <div class="view-img-wrapper" id="viewImgWrapper">
+            <img src="" alt="عرض الصورة" id="fullActiveImg">
+        </div>
+    </div>
+
+    <div class="exit-toast" id="exitToast">اضغط مرة أخرى للخروج</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
