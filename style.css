@@ -174,6 +174,11 @@ body {
     margin-top: 10px;
 }
 
+/* الصفحة التانية تحت الأولى بمسافة زي المسافة بين نصّي الصفحة */
+.images-wrapper + .images-wrapper {
+    margin-top: 25px;
+}
+
 /* المنيو صورة عريضة واحدة: تبان كاملة بالعرض، والضغط عليها يفتح العرض المكبّر */
 .images-wrapper .img-card {
     background: #ffffff;
@@ -264,20 +269,35 @@ body {
     transform: translateX(-50%) translateY(0);
 }
 
+/* أيقونات SVG مضمّنة: بتاخد حجمها من حجم خط العنصر اللي جواها */
+.icon-svg {
+    height: 1em;
+    width: auto;
+    fill: currentColor;
+    display: inline-block;
+    flex: 0 0 auto;
+}
+
 /* شاشات أكبر: نافذة المنيو أوسع، ونصّي المنيو جنب بعض */
 @media (min-width: 900px) {
     .modal-box {
         max-width: 940px;
     }
     .images-wrapper {
-        /* RTL: row-reverse keeps the left half of the menu on the left */
-        flex-direction: row-reverse;
+        /* RTL: row keeps the right half of the page on the right */
+        flex-direction: row;
         align-items: flex-start;
         gap: 6px;
     }
     .images-wrapper .img-card {
-        flex: 1 1 0;
         min-width: 0;
+    }
+    /* كل نص بعرضه الأصلي، عشان نصّي الصفحة يطلعوا بنفس الطول */
+    .images-wrapper .img-card:nth-child(1) {
+        flex: 603 1 0;
+    }
+    .images-wrapper .img-card:nth-child(2) {
+        flex: 676 1 0;
     }
 }
 
