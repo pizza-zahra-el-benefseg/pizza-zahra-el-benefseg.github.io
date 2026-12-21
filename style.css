@@ -264,10 +264,20 @@ body {
     transform: translateX(-50%) translateY(0);
 }
 
-/* شاشات أكبر: نافذة المنيو أوسع عشان الصورة العريضة تبان أوضح */
+/* شاشات أكبر: نافذة المنيو أوسع، ونصّي المنيو جنب بعض */
 @media (min-width: 900px) {
     .modal-box {
         max-width: 940px;
+    }
+    .images-wrapper {
+        /* RTL: row-reverse keeps the left half of the menu on the left */
+        flex-direction: row-reverse;
+        align-items: flex-start;
+        gap: 6px;
+    }
+    .images-wrapper .img-card {
+        flex: 1 1 0;
+        min-width: 0;
     }
 }
 
